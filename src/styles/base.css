@@ -1,0 +1,56 @@
+/* reset, box-sizing, body/html */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* html, body {
+  overflow-x: hidden;
+} */
+
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+
+body {
+  font-family: var(--font-body);
+  min-width: 320px;
+  min-height: 100vh;
+
+  /* Font rendering optimization */
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Typography */
+h1, h2, h3, .logo {
+  font-family: var(--font-heading);
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+/* Links */
+a {
+  font-weight: 500;
+  color: var(--color-accent-yellow);
+  text-decoration: inherit;
+}
+
+a:hover {
+  color: var(--color-accent-blue);
+}
+
+/* Allowed: reset, box-sizing, html/body defaults, global typography */
+
+/* Forbidden: colors, buttons, layout classes */

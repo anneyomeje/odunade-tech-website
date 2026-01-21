@@ -1,0 +1,53 @@
+/* Base badge */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.2;
+
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+
+  width: fit-content;
+  white-space: nowrap;
+
+  border: 1px solid transparent;
+}
+
+/* SUCCESS — Verified / Active / Eligible */
+.success {
+  color: #1b5e20;
+  background: #e6f4ea;
+  border-color: #b7e1c2;
+}
+
+/* WARNING — Pending / Incomplete */
+.warning {
+  color: #8a5a00;              /* darker than your original */
+  background: #fff3cd;        /* accessible warning bg */
+  border-color: #ffe69c;
+}
+
+/* ERROR — Rejected / Blocked */
+.error {
+  color: #7f1d1d;
+  background: #fdecea;
+  border-color: #f5c2c7;
+}
+
+/* INFO — Under review / Processing */
+.info {
+  color: #0d47a1;
+  background: #e3f2fd;
+  border-color: #bbdefb;
+}
+
+/* NEUTRAL — Inactive / Locked */
+.neutral {
+  color: var(--color-text-muted);
+  background: var(--color-surface);
+  border-color: var(--color-border-light);
+}

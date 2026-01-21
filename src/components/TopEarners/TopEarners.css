@@ -1,0 +1,165 @@
+/* .top-earners {
+  background: #fff;
+  border-radius: 16px;
+  padding: 1.75rem;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.06);
+
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.top-earners-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.top-earners-header h3 {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.top-earners-header span {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+.earners-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.earner-row {
+  display: grid;
+  grid-template-columns: 40px 1fr auto;
+  align-items: center;
+  padding: 0.5rem 0;
+}
+
+.rank {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+.name {
+  font-size: 0.85rem;
+}
+
+.amount {
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.earner-self {
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid #eee;
+  text-align: center;
+}
+
+.earner-self p {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  margin-bottom: 0.25rem;
+}
+
+.earner-self strong {
+  font-size: 1.4rem;
+  display: block;
+}
+
+.earner-self span {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+} */
+
+/* RIGHT RAIL CONTAINER */
+.dashboard-rail {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  width: 100%;
+
+  /* position: sticky;
+  top: 1.5rem;  CHECK THESE TO KEEP RIGHT SIDE ALWAYS VISIBLE WHILE SCROLLING; THIS DIDN'T WORK*/
+}
+
+/* GENERIC RAIL CARD */
+.rail-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 1.25rem;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+}
+
+.rail-card h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  margin-bottom: 0.5rem;
+}
+
+/* HEADER (Top Earners only) */
+.rail-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.75rem;
+}
+
+.rail-card-header span {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+/* TOP EARNERS LIST */
+.earners-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.earner-row {
+  display: grid;
+  grid-template-columns: 36px 1fr auto;
+  align-items: center;
+  padding: 0.45rem 0;
+}
+
+.rank {
+  font-size: 0.7rem;
+  color: var(--color-text-muted);
+}
+
+.name {
+  font-size: 0.8rem;
+}
+
+.amount {
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+/* METRIC */
+.metric {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin: 0.25rem 0;
+}
+
+/* HINTS */
+.rail-hint {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+.rail-hint strong {
+  color: var(--color-accent-blue);
+}
+
+.rail-hint.positive {
+  color: var(--color-accent-blue);
+  font-weight: 500;
+}

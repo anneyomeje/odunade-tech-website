@@ -1,0 +1,84 @@
+.dashboard-actions {
+  position: sticky;
+  top: 1.5rem;
+  align-self: start; /* important in grid */
+
+  background: var(--color-surface);
+  border-radius: 16px;
+  padding: 1.5rem;
+  
+
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+
+  box-shadow: 0 8px 28px rgba(0,0,0,0.06);
+}
+
+.actions-title {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  margin-bottom: 0.5rem;
+}
+
+/* Base button */
+.action-btn {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.9rem;
+
+  border: none;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.action-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+/* Variants */
+.action-btn.primary {
+  background: var(--color-accent-yellow);
+  color: #000;
+}
+
+.action-btn.accent {
+  background: var(--color-accent-blue);
+  color: #fff;
+}
+
+.action-btn.loan {
+  background: #000;
+  color: #fff;
+  position: relative;
+}
+
+.action-btn.subtle {
+  background: #fff;
+  border: 1px solid var(--color-border-light);
+}
+
+/* Disabled loan */
+.action-btn.disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  pointer-events: auto; /* still allow hover for hint */
+}
+
+.action-btn.disabled .action-hint {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 0.7rem;
+  color: var(--color-text-muted);
+}
+
+.action-hint {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: var(--color-text-muted);
+}

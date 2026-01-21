@@ -1,0 +1,6 @@
+.dashboard-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) var(--right-rail-width);
+  gap: 2rem;
+   /* align-items: start; */
+}

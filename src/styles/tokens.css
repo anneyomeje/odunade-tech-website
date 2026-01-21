@@ -1,0 +1,66 @@
+/* ================================
+   ODUNADE DESIGN TOKENS
+   ================================ */
+
+/* ---------- COLORS ---------- */
+:root {
+  /* Base surfaces */
+  --color-bg: #f9f9f9;
+  --color-surface: #ffffff;
+
+  /* Text */
+  --color-text-primary: #333333;
+  --color-text-secondary: #555555;
+  --color-text-muted: #777777;
+  --color-text-light: #ffffff; /* for dark backgrounds */
+
+  /* Brand accents */
+  --color-accent-yellow: #fdd835; /* progress, growth */
+  --color-accent-bright-yellow: #ffeb3b;
+  --color-accent-blue: #2962ff;   /* system feedback, trust */
+  --color-blue-filter: #667eea;
+
+  /* Semantic */
+  --color-success-green: #2e7d32; /* MONEY ONLY */
+  --color-failure-red: #c62828;  /* MONEY ONLY */
+  --color-warning: #ffb300;
+  --color-danger: #d32f2f;
+
+  /* Dark anchors */
+  --color-dark: #000000;
+  --color-dark-muted: #111111;
+
+  /* Borders */
+  --color-border-light: #eeeeee;
+
+  /* Right Dashboard Panel width */
+  --right-rail-width: 320px;
+}
+
+
+/* ---------- TYPOGRAPHY ---------- */
+:root {
+  --font-heading: 'Space Grotesk', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+}
+
+/* ---------- RADII ---------- */
+:root {
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+}
+
+/* ---------- SHADOWS ---------- */
+:root {
+  --shadow-sm: 0 2px 8px rgba(0,0,0,0.05);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* ================================
+   END DESIGN TOKENS
+   ================================
+
+   This file should ONLY contain CSS custom properties.
+   Move any CSS rules with selectors to base.css or utilities.css
+   ================================ */
